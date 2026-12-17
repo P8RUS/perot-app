@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 120 120">
+  <!-- gerado por ferramentas/gerar-logo.js a partir de js/logo.js; não edite aqui -->
+  <style>
+    .lg-capa { fill: #1d3a2e } .lg-pagina { fill: #fffaf0 }
+    .lg-borda { stroke: #1d3a2e; stroke-width: 1.1; stroke-linejoin: round }
+    .lg-texto { fill: none; stroke: #6f675d; stroke-width: 0.9; stroke-linecap: round; opacity: 0.45 }
+    .lg-fita, .lg-maca { fill: #b0463b }
+    .lg-raiz, .lg-galho, .lg-cabo { fill: none; stroke: #7b5535; stroke-linecap: round }
+    .lg-raiz { stroke-width: 2.2 } .lg-galho { stroke-width: 2.6 } .lg-cabo { stroke-width: 0.8 }
+    .lg-tronco { fill: #7b5535 }
+    .lg-casca { fill: none; stroke: #1d3a2e; stroke-width: 0.7; opacity: 0.35; stroke-linecap: round }
+    .lg-copa, .lg-folha { fill: #2f5c46 }
+    .lg-brilho { fill: #6f9c63; opacity: 0.45 }
+    .lg-folha2, .lg-folhinha { fill: #6f9c63 }
+    .lg-nervura { fill: none; stroke: #fffaf0; stroke-width: 0.55; opacity: 0.55; stroke-linecap: round }
+    .lg-luz { fill: none; stroke: #fff; stroke-width: 0.8; opacity: 0.7; stroke-linecap: round }
+    .nome { fill: #1d3a2e }
+    @media (prefers-color-scheme: dark) {
+    .lg-capa { fill: #3d6d55 } .lg-pagina { fill: #f3ecdf }
+    .lg-borda { stroke: #3d6d55; stroke-width: 1.1; stroke-linejoin: round }
+    .lg-texto { fill: none; stroke: #a89f92; stroke-width: 0.9; stroke-linecap: round; opacity: 0.45 }
+    .lg-fita, .lg-maca { fill: #e98f7f }
+    .lg-raiz, .lg-galho, .lg-cabo { fill: none; stroke: #b88a5f; stroke-linecap: round }
+    .lg-raiz { stroke-width: 2.2 } .lg-galho { stroke-width: 2.6 } .lg-cabo { stroke-width: 0.8 }
+    .lg-tronco { fill: #b88a5f }
+    .lg-casca { fill: none; stroke: #3d6d55; stroke-width: 0.7; opacity: 0.35; stroke-linecap: round }
+    .lg-copa, .lg-folha { fill: #8fc2a1 }
+    .lg-brilho { fill: #b4dba0; opacity: 0.45 }
+    .lg-folha2, .lg-folhinha { fill: #b4dba0 }
+    .lg-nervura { fill: none; stroke: #f3ecdf; stroke-width: 0.55; opacity: 0.55; stroke-linecap: round }
+    .lg-luz { fill: none; stroke: #fff; stroke-width: 0.8; opacity: 0.7; stroke-linecap: round }
+    .nome { fill: #f0e9dd }
+    }
+  </style>
+  
+  <defs>
+    <g id="perot-folha">
+      <path d="M0 0 C2.5 -3.2 7 -3.2 9.5 0 C7 3.2 2.5 3.2 0 0 Z"/>
+      <path class="lg-nervura" d="M1 0 L8.4 0"/>
+    </g>
+    <g id="perot-maca">
+      <path class="lg-maca" d="M0 -2.2 C-1.4 -3.6 -4 -3.2 -4 -0.2 C-4 3 -1.8 4.4 0 3.6 C1.8 4.4 4 3 4 -0.2 C4 -3.2 1.4 -3.6 0 -2.2 Z"/>
+      <path class="lg-cabo" d="M0 -2.2 Q0.2 -4 1.2 -4.8"/>
+      <path class="lg-folhinha" d="M0.7 -3.7 C1.9 -5.3 3.7 -5.1 4.1 -4.5 C3.1 -3.5 1.7 -3.3 0.7 -3.7 Z"/>
+      <path class="lg-luz" d="M-2.5 -0.6 C-2.6 -1.7 -1.9 -2.4 -1.1 -2.5"/>
+    </g>
+  </defs>
+
+  <!-- a Bíblia aberta: capa, folhas de baixo, folhas de cima, linhas de texto e a fita -->
+  <path class="lg-capa" d="M60 87 C50 81 26 79 9 85 L9 103 C26 97 50 99 60 105 C70 99 94 97 111 103 L111 85 C94 79 70 81 60 87 Z"/>
+  <path class="lg-pagina lg-borda" d="M60 86 C50 80 28 78 12 84 L12 100 C28 94 50 96 60 102 Z"/>
+  <path class="lg-pagina lg-borda" d="M60 86 C70 80 92 78 108 84 L108 100 C92 94 70 96 60 102 Z"/>
+  <path class="lg-pagina lg-borda" d="M60 84 C50 78 28 76 14 82 L14 97 C28 91 50 93 60 99 Z"/>
+  <path class="lg-pagina lg-borda" d="M60 84 C70 78 92 76 106 82 L106 97 C92 91 70 93 60 99 Z"/>
+  <path class="lg-texto" d="M22 84.5 C32 81 46 81.5 54 85.5 M22 88.5 C32 85 46 85.5 54 89.5 M22 92.5 C32 89 46 89.5 54 93.5"/>
+  <path class="lg-texto" d="M98 84.5 C88 81 74 81.5 66 85.5 M98 88.5 C88 85 74 85.5 66 89.5 M98 92.5 C88 89 74 89.5 66 93.5"/>
+  <path class="lg-borda" fill="none" d="M60 84 L60 99"/>
+  <path class="lg-fita" d="M61.2 99 L61.2 112 L63.6 109.6 L66 112 L66 98.2 Z"/>
+
+  <!-- a árvore nasce do meio do livro -->
+  <path class="lg-raiz" d="M57 86.5 C53 84.5 48 85 43 87 M63 86.5 C67 84.5 72 85 77 87 M58.5 88 C56.5 89.5 53.5 90.3 50.5 90.8"/>
+  <path class="lg-tronco" d="M55 89 C56.8 80 57.4 70 56.6 56 L63.4 56 C62.6 70 63.2 80 65 89 C62 87.6 58 87.6 55 89 Z"/>
+  <path class="lg-casca" d="M59 85 C59.6 77 60 69 59.5 61 M61.6 80 C61.9 75 62 71 61.7 66"/>
+  <path class="lg-galho" d="M58 68 C53 64 48 61.5 42 60 M62 64 C67 60 72 58 79 57.5 M60 58 L60 44"/>
+
+  <!-- copa -->
+  <g class="lg-copa">
+    <circle cx="60" cy="40" r="22"/><circle cx="40" cy="47" r="14"/><circle cx="80" cy="47" r="14"/>
+    <circle cx="44" cy="30" r="14"/><circle cx="76" cy="30" r="14"/><circle cx="60" cy="22" r="15"/>
+  </g>
+  <g class="lg-brilho">
+    <circle cx="49" cy="25" r="7"/><circle cx="71" cy="21" r="6"/><circle cx="37" cy="43" r="5"/><circle cx="83" cy="40" r="5.5"/>
+  </g>
+  <use href="#perot-folha" class="lg-folha" transform="translate(26 45) rotate(160)"/><use href="#perot-folha" class="lg-folha2" transform="translate(30 29) rotate(-150)"/><use href="#perot-folha" class="lg-folha" transform="translate(44 17) rotate(-118)"/><use href="#perot-folha" class="lg-folha2" transform="translate(60 8) rotate(-90)"/><use href="#perot-folha" class="lg-folha" transform="translate(76 17) rotate(-62)"/><use href="#perot-folha" class="lg-folha2" transform="translate(90 29) rotate(-30)"/><use href="#perot-folha" class="lg-folha" transform="translate(93 46) rotate(18)"/><use href="#perot-folha" class="lg-folha2" transform="translate(82 58) rotate(52)"/><use href="#perot-folha" class="lg-folha2" transform="translate(38 58) rotate(128)"/><use href="#perot-folha" class="lg-folha" transform="translate(52 9) rotate(-104)"/><use href="#perot-folha" class="lg-folha" transform="translate(68 9) rotate(-76)"/>
+
+  <!-- maçãs -->
+  <use href="#perot-maca" transform="translate(45 37) scale(1.05)"/><use href="#perot-maca" transform="translate(66 27) scale(1)"/><use href="#perot-maca" transform="translate(56 47) scale(1.1)"/><use href="#perot-maca" transform="translate(77 43) scale(1)"/><use href="#perot-maca" transform="translate(53 21) scale(0.9)"/><use href="#perot-maca" transform="translate(39 51) scale(0.95)"/><use href="#perot-maca" transform="translate(71 56) scale(1)"/><use href="#perot-maca" transform="translate(84 31) scale(0.85)"/>
+  
+</svg>
