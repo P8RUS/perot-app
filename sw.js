@@ -107,7 +107,10 @@ const FONTES = "perot-fontes";
 
 self.addEventListener("install", (evento) => {
   evento.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(ESSENCIAIS)).then(() => self.skipWaiting())
+    // cache: "reload" pula o cache do navegador: a versão nova guarda os arquivos novos, não os de minutos atrás.
+    caches.open(CACHE)
+      .then((c) => c.addAll(ESSENCIAIS.map((a) => new Request(a, { cache: "reload" }))))
+      .then(() => self.skipWaiting())
   );
 });
 
